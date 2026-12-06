@@ -121,16 +121,16 @@
     "@storybook/addon-docs": "^10.6.7",
     "@storybook/addon-themes": "^10.6.7",
     "@storybook/web-components-vite": "^10.6.7",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.14.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
     "lit": "^3.3.3",
     "prettier": "^3.10.1",
     "sass": "^1.108.2",
     "storybook": "^10.6.1",
-    "stylescape": "^0.5.5",
+    "stylescape": "^0.5.6",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.1"
   }
 }
